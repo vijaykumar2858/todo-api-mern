@@ -1,4 +1,4 @@
-# Todo Management System
+# <img src="./frontend/public/your-icon.png" alt="Logo" width="32" align="absmiddle" /> Todo Management System
 
 A full-stack Todo Management Application built with the MERN stack, featuring JWT authentication, role-based authorization, and an admin dashboard.
 
