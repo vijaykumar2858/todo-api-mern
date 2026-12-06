@@ -1,4 +1,4 @@
-# Todo Management System
+# <img src="./frontend/public/Todo-icon.png" alt="Logo" width="32" align="absmiddle"/> TaskFlow — MERN Task Management System
 
 A full-stack task management application with JWT authentication, role-based permissions, and an admin dashboard.
 
