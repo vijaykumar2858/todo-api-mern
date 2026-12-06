@@ -22,11 +22,13 @@ A full-stack task management application with JWT authentication, role-based per
 
 **Backend API:** https://todo-api-backend-poo2.onrender.com
 
-### Login and Signup
+### Login 
 
-| Login                                     | Signup                                      |
-| ----------------------------------------- | ------------------------------------------- |
-| ![Login Page](docs/screenshots/login.png) | ![Signup Page](docs/screenshots/signup.png) |
+![Login Page](docs/screenshots/login.png) 
+
+### Signup
+
+![Signup Page](docs/screenshots/signup.png) 
 
 ### Task Dashboard
 
@@ -44,11 +46,15 @@ A full-stack task management application with JWT authentication, role-based per
 
 ![Admin User Management](docs/screenshots/admin-user-management.png)
 
-### Dark Theme
+## Dark Theme
 
-| Admin Dashboard                                                | Task List                                                |
-| -------------------------------------------------------------- | -------------------------------------------------------- |
-| ![Admin Dark Theme](docs/screenshots/admin-dashboard-dark.png) | ![Tasks Dark Theme](docs/screenshots/task-list-dark.png) |
+### Admin Dashboard                                                
+                                              
+![Admin Dark Theme](docs/screenshots/admin-dashboard-dark.png)
+
+### Task List  
+
+![Tasks Dark Theme](docs/screenshots/task-list-dark.png)
 
 ---
 
