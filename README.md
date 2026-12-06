@@ -140,7 +140,7 @@ flowchart TD
 
 ---
 
-## 6. Folder Structure
+## 6. Repository Structure 📁
 
 ```text
  todo-api-mern/
@@ -181,7 +181,7 @@ flowchart TD
 
 ---
 
-## 7. API Documentation
+## 7. API Documentation 📋
 
 **Production API base URL:** `https://todo-api-backend-poo2.onrender.com`  
 **Local API base URL:** `http://localhost:3000`
@@ -244,7 +244,7 @@ All `/users` endpoints require authentication and the `admin` role.
 
 ---
 
-## 8. Roles and Permissions
+## 8. Roles and Permissions 
 
 | Capability                     | User | Moderator | Admin |
 | ------------------------------ | ---: | --------: | ----: |
@@ -261,7 +261,7 @@ The backend enforces these permissions through middleware. The frontend also res
 
 ---
 
-## 9. Database Schema
+## 9. Database Schema 📊
 
 The application uses two Mongoose models. Mongoose creates the `users` and `todos` collections.
 
@@ -329,7 +329,7 @@ Vite exposes variables prefixed with `VITE_` to browser code. Do not put secrets
 
 ---
 
-## 11. Getting Started
+## 11. Getting Started 🗽
 
 ### Prerequisites
 
@@ -429,7 +429,7 @@ Run each command from its respective directory.
 
 ---
 
-## 13. Testing
+## 13. Testing 🧪
 
 No automated unit or integration tests are currently configured. The backend `npm test` script is a placeholder. Frontend linting is available:
 
@@ -440,7 +440,7 @@ npm run lint
 
 ---
 
-## 14. Deployment
+## 14. Deployment 
 
 The application is deployed on Render, with MongoDB Atlas as the database provider.
 
@@ -454,7 +454,7 @@ The deployed frontend must use the backend URL as `VITE_API_URL`. The backend's 
 
 ---
 
-## 15. Challenges and Technical Learnings
+## 15. Challenges and Technical Learnings 🤔
 
 - **Role-based authorization:** Mapped roles to explicit permissions and applied middleware to distinguish own-resource access from all-resource access.
 - **Resource ownership:** Stored the creator's ObjectId on each todo and checked ownership before user-level read, update, and delete operations.
@@ -473,7 +473,7 @@ The deployed frontend must use the backend URL as `VITE_API_URL`. The backend's 
 
 ---
 
-## 17. Author and License
+## 17. Author and License 😎
 
 **Vijay Kumar**  
 GitHub: [@vijaykumar2858](https://github.com/vijaykumar2858)  
