@@ -32,6 +32,13 @@ function isStrictNumber(val) {
 // Middleware if you want to use req.body in code
 app.use(express.json());
 
+app.get("/", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "Todo API is running",
+  });
+});
+
 app.use("/todos", authenticateToken, todoRoutes);
 app.use("/users", authenticateToken, userRoutes);
 app.use("/auth", userAuthRoutes);
