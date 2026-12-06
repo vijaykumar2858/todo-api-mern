@@ -18,22 +18,37 @@ A full-stack task management application with JWT authentication, role-based per
 
 ## 1. Demo
 
-**Live Application:** [TODO: Add frontend deployment URL]
+**Live Application:** https://todo-api-frontend-fnzb.onrender.com
 
-**Backend API:** [TODO: Add backend deployment URL]
+**Backend API:** https://todo-api-backend-poo2.onrender.com
 
-### Screenshots
+### Login and Signup
 
-<!-- Replace these placeholders with actual screenshots -->
+| Login                                     | Signup                                      |
+| ----------------------------------------- | ------------------------------------------- |
+| ![Login Page](docs/screenshots/login.png) | ![Signup Page](docs/screenshots/signup.png) |
 
-![Login Page](screenshots/login.png)
-*Login page*
+### Task Dashboard
 
-![Todo Dashboard](screenshots/todos.png)
-*Todo management dashboard*
+![Task Dashboard](docs/screenshots/tasks-dashboard.png)
 
-![Admin Dashboard](screenshots/admin.png)
-*Admin dashboard*
+### Task List
+
+![Task List](docs/screenshots/task-list.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+
+### Admin User Management
+
+![Admin User Management](docs/screenshots/admin-user-management.png)
+
+### Dark Theme
+
+| Admin Dashboard                                                | Task List                                                |
+| -------------------------------------------------------------- | -------------------------------------------------------- |
+| ![Admin Dark Theme](docs/screenshots/admin-dashboard-dark.png) | ![Tasks Dark Theme](docs/screenshots/task-list-dark.png) |
 
 ---
 
@@ -46,23 +61,27 @@ TaskFlow provides an authenticated place to create and manage personal tasks. It
 ## 3. Features
 
 ### Authentication
+
 - User signup and login with JWT-based authentication and bcrypt password hashing.
 - Authenticated user verification through the `/auth/me` endpoint.
 - Frontend authentication state managed with React Context and a token stored in localStorage.
 
 ### Task Management
+
 - Create, view, update, and delete tasks.
 - Mark tasks as completed or pending.
 - Search tasks by task name and limit the number of results.
 - Combine search and limit query parameters.
 
 ### Authorization and Validation
+
 - Three roles: `user`, `moderator`, and `admin`.
 - Permission-based access to own todos or todos belonging to any user.
 - Zod validation for API request bodies and frontend forms.
 - MongoDB ObjectId validation and centralized API error handling.
 
 ### User Interface
+
 - React single-page application with protected routes.
 - Admin-only dashboard for listing, creating, editing, deleting users, and changing roles.
 - Light and dark themes with the selected theme stored in localStorage.
@@ -72,21 +91,21 @@ TaskFlow provides an authenticated place to create and manage personal tasks. It
 
 ## 4. Tech Stack
 
-| Layer | Technology | Purpose |
-|---|---|---|
-| Frontend | React 19 | User interface |
-| Build tool | Vite 8 | Frontend development and production build |
-| Styling | Tailwind CSS 4 | Utility-first styling |
-| Routing | React Router DOM 7 | Client-side routes and protected pages |
-| State | React Context API and hooks | Authentication, theme, and component state |
-| Backend | Node.js 24, Express 5 | REST API server |
-| Database | MongoDB Atlas | Persistent data storage |
-| ODM | Mongoose 9 | MongoDB schemas and queries |
-| Authentication | jsonwebtoken | JWT creation and verification |
-| Password hashing | bcrypt 6 | Password hashing and comparison |
-| Validation | Zod 4 | Request and form validation |
-| Middleware | CORS | Cross-origin frontend access |
-| Code quality | ESLint 10 | Frontend linting |
+| Layer            | Technology                  | Purpose                                    |
+| ---------------- | --------------------------- | ------------------------------------------ |
+| Frontend         | React 19                    | User interface                             |
+| Build tool       | Vite 8                      | Frontend development and production build  |
+| Styling          | Tailwind CSS 4              | Utility-first styling                      |
+| Routing          | React Router DOM 7          | Client-side routes and protected pages     |
+| State            | React Context API and hooks | Authentication, theme, and component state |
+| Backend          | Node.js 24, Express 5       | REST API server                            |
+| Database         | MongoDB Atlas               | Persistent data storage                    |
+| ODM              | Mongoose 9                  | MongoDB schemas and queries                |
+| Authentication   | jsonwebtoken                | JWT creation and verification              |
+| Password hashing | bcrypt 6                    | Password hashing and comparison            |
+| Validation       | Zod 4                       | Request and form validation                |
+| Middleware       | CORS                        | Cross-origin frontend access               |
+| Code quality     | ESLint 10                   | Frontend linting                           |
 
 ---
 
@@ -169,28 +188,28 @@ Authorization: Bearer <JWT_TOKEN>
 
 ### Authentication
 
-| Method | Endpoint | Auth required | Description |
-|---|---|---|---|
-| POST | `/auth/signup` | No | Register a user account |
-| POST | `/auth/login` | No | Verify credentials and return a JWT |
-| GET | `/auth/me` | Yes | Return the authenticated user's details |
+| Method | Endpoint       | Auth required | Description                             |
+| ------ | -------------- | ------------- | --------------------------------------- |
+| POST   | `/auth/signup` | No            | Register a user account                 |
+| POST   | `/auth/login`  | No            | Verify credentials and return a JWT     |
+| GET    | `/auth/me`     | Yes           | Return the authenticated user's details |
 
 ### Todos
 
-| Method | Endpoint | Auth required | Description |
-|---|---|---|---|
-| GET | `/todos` | Yes | List todos allowed by the user's role |
-| GET | `/todos/:id` | Yes | Get one todo, subject to permission checks |
-| POST | `/todos` | Yes | Create a todo for the authenticated user |
-| PATCH | `/todos/:id` | Yes | Update a todo's task or completion status |
-| DELETE | `/todos/:id` | Yes | Delete a todo, subject to permission checks |
+| Method | Endpoint     | Auth required | Description                                 |
+| ------ | ------------ | ------------- | ------------------------------------------- |
+| GET    | `/todos`     | Yes           | List todos allowed by the user's role       |
+| GET    | `/todos/:id` | Yes           | Get one todo, subject to permission checks  |
+| POST   | `/todos`     | Yes           | Create a todo for the authenticated user    |
+| PATCH  | `/todos/:id` | Yes           | Update a todo's task or completion status   |
+| DELETE | `/todos/:id` | Yes           | Delete a todo, subject to permission checks |
 
 Supported query parameters for `GET /todos`:
 
-| Parameter | Description | Example |
-|---|---|---|
-| `search` | Case-insensitive task-name search | `/todos?search=react` |
-| `limit` | Maximum number of results; must be a positive integer | `/todos?limit=5` |
+| Parameter | Description                                           | Example               |
+| --------- | ----------------------------------------------------- | --------------------- |
+| `search`  | Case-insensitive task-name search                     | `/todos?search=react` |
+| `limit`   | Maximum number of results; must be a positive integer | `/todos?limit=5`      |
 
 Parameters can be combined:
 
@@ -202,35 +221,35 @@ GET /todos?search=react&limit=5
 
 All `/users` endpoints require authentication and the `admin` role.
 
-| Method | Endpoint | Auth required | Description |
-|---|---|---|---|
-| GET | `/users` | Yes — Admin | List users |
-| GET | `/users/:id` | Yes — Admin | Get one user |
-| POST | `/users` | Yes — Admin | Create a user and assign a role |
-| PATCH | `/users/:id` | Yes — Admin | Update user profile fields |
-| PATCH | `/users/:id/role` | Yes — Admin | Change a user's role |
-| DELETE | `/users/:id` | Yes — Admin | Delete a user account |
+| Method | Endpoint          | Auth required | Description                     |
+| ------ | ----------------- | ------------- | ------------------------------- |
+| GET    | `/users`          | Yes — Admin   | List users                      |
+| GET    | `/users/:id`      | Yes — Admin   | Get one user                    |
+| POST   | `/users`          | Yes — Admin   | Create a user and assign a role |
+| PATCH  | `/users/:id`      | Yes — Admin   | Update user profile fields      |
+| PATCH  | `/users/:id/role` | Yes — Admin   | Change a user's role            |
+| DELETE | `/users/:id`      | Yes — Admin   | Delete a user account           |
 
 ### API Health Check
 
-| Method | Endpoint | Auth required | Description |
-|---|---|---|---|
-| GET | `/` | No | Return API running status |
+| Method | Endpoint | Auth required | Description               |
+| ------ | -------- | ------------- | ------------------------- |
+| GET    | `/`      | No            | Return API running status |
 
 ---
 
 ## 8. Roles and Permissions
 
-| Capability | User | Moderator | Admin |
-|---|---:|---:|---:|
-| Create todos | Yes | Yes | Yes |
-| Read own todos | Yes | Yes | Yes |
-| Read all users' todos | No | Yes | Yes |
-| Update own todos | Yes | Yes | Yes |
-| Update all users' todos | No | Yes | Yes |
-| Delete own todos | Yes | Yes | Yes |
-| Delete all users' todos | No | Yes | Yes |
-| Manage user accounts and roles | No | No | Yes |
+| Capability                     | User | Moderator | Admin |
+| ------------------------------ | ---: | --------: | ----: |
+| Create todos                   |  Yes |       Yes |   Yes |
+| Read own todos                 |  Yes |       Yes |   Yes |
+| Read all users' todos          |   No |       Yes |   Yes |
+| Update own todos               |  Yes |       Yes |   Yes |
+| Update all users' todos        |   No |       Yes |   Yes |
+| Delete own todos               |  Yes |       Yes |   Yes |
+| Delete all users' todos        |   No |       Yes |   Yes |
+| Manage user accounts and roles |   No |        No |   Yes |
 
 The backend enforces these permissions through middleware. The frontend also restricts the Admin page to users whose role is `admin`.
 
@@ -242,22 +261,22 @@ The application uses two Mongoose models. Mongoose creates the `users` and `todo
 
 ### Users — `users`
 
-| Field | Type | Details |
-|---|---|---|
-| `_id` | ObjectId | MongoDB document identifier |
-| `name` | String | Required |
-| `email` | String | Required and unique |
-| `password` | String | Required; excluded from query results by default |
-| `role` | String | Required; enum: `user`, `moderator`, `admin`; defaults to `user` |
+| Field      | Type     | Details                                                          |
+| ---------- | -------- | ---------------------------------------------------------------- |
+| `_id`      | ObjectId | MongoDB document identifier                                      |
+| `name`     | String   | Required                                                         |
+| `email`    | String   | Required and unique                                              |
+| `password` | String   | Required; excluded from query results by default                 |
+| `role`     | String   | Required; enum: `user`, `moderator`, `admin`; defaults to `user` |
 
 ### Todos — `todos`
 
-| Field | Type | Details |
-|---|---|---|
-| `_id` | ObjectId | MongoDB document identifier |
-| `task` | String | Required |
-| `completed` | Boolean | Defaults to `false` |
-| `userId` | ObjectId | Required reference to the owning user |
+| Field       | Type     | Details                               |
+| ----------- | -------- | ------------------------------------- |
+| `_id`       | ObjectId | MongoDB document identifier           |
+| `task`      | String   | Required                              |
+| `completed` | Boolean  | Defaults to `false`                   |
+| `userId`    | ObjectId | Required reference to the owning user |
 
 **Relationship:** One user can own multiple todos. Each todo stores its owner's ID in `userId`.
 
@@ -287,17 +306,17 @@ Create separate environment files. Do not commit real `.env` or `.env.local` fil
 
 ### Backend — `backend/.env.local`
 
-| Variable | Description | Example |
-|---|---|---|
-| `PORT` | Express server port | `3000` |
-| `MONGODB_URI` | MongoDB connection URI | `mongodb+srv://<user>:<password>@<cluster>/<database>` |
-| `JWT_SECRET` | Secret used to sign and verify JWTs | `replace_with_a_long_random_secret` |
-| `CLIENT_URL` | Allowed frontend origin for CORS | `http://localhost:5173` |
+| Variable      | Description                         | Example                                                |
+| ------------- | ----------------------------------- | ------------------------------------------------------ |
+| `PORT`        | Express server port                 | `3000`                                                 |
+| `MONGODB_URI` | MongoDB connection URI              | `mongodb+srv://<user>:<password>@<cluster>/<database>` |
+| `JWT_SECRET`  | Secret used to sign and verify JWTs | `replace_with_a_long_random_secret`                    |
+| `CLIENT_URL`  | Allowed frontend origin for CORS    | `http://localhost:5173`                                |
 
 ### Frontend — `frontend/.env.local`
 
-| Variable | Description | Example |
-|---|---|---|
+| Variable       | Description          | Example                 |
+| -------------- | -------------------- | ----------------------- |
 | `VITE_API_URL` | Backend API base URL | `http://localhost:3000` |
 
 Vite exposes variables prefixed with `VITE_` to browser code. Do not put secrets in frontend environment variables.
@@ -387,20 +406,20 @@ Run each command from its respective directory.
 
 ### Backend (`backend/`)
 
-| Command | Description |
-|---|---|
-| `npm run dev` | Start the API with Nodemon and load `.env.local` |
-| `npm start` | Start the API with Node.js and load `.env.local` |
-| `npm test` | Currently a placeholder; exits with an error because tests are not configured |
+| Command       | Description                                                                   |
+| ------------- | ----------------------------------------------------------------------------- |
+| `npm run dev` | Start the API with Nodemon and load `.env.local`                              |
+| `npm start`   | Start the API with Node.js and load `.env.local`                              |
+| `npm test`    | Currently a placeholder; exits with an error because tests are not configured |
 
 ### Frontend (`frontend/`)
 
-| Command | Description |
-|---|---|
-| `npm run dev` | Start the Vite development server |
-| `npm run build` | Build the frontend for production |
+| Command           | Description                          |
+| ----------------- | ------------------------------------ |
+| `npm run dev`     | Start the Vite development server    |
+| `npm run build`   | Build the frontend for production    |
 | `npm run preview` | Preview the production build locally |
-| `npm run lint` | Run ESLint |
+| `npm run lint`    | Run ESLint                           |
 
 ---
 
@@ -419,11 +438,11 @@ npm run lint
 
 The application is deployed on Render, with MongoDB Atlas as the database provider.
 
-| Component | Platform | URL |
-|---|---|---|
-| Frontend | Render | [todo-api-frontend-fnzb.onrender.com](https://todo-api-frontend-fnzb.onrender.com) |
-| Backend API | Render | [todo-api-backend-poo2.onrender.com](https://todo-api-backend-poo2.onrender.com) |
-| Database | MongoDB Atlas | Managed database; connection URI is private |
+| Component   | Platform      | URL                                                                                |
+| ----------- | ------------- | ---------------------------------------------------------------------------------- |
+| Frontend    | Render        | [todo-api-frontend-fnzb.onrender.com](https://todo-api-frontend-fnzb.onrender.com) |
+| Backend API | Render        | [todo-api-backend-poo2.onrender.com](https://todo-api-backend-poo2.onrender.com)   |
+| Database    | MongoDB Atlas | Managed database; connection URI is private                                        |
 
 The deployed frontend must use the backend URL as `VITE_API_URL`. The backend's `CLIENT_URL` must match the deployed frontend origin.
 
