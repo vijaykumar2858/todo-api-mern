@@ -1,4 +1,4 @@
-# TaskFlow — MERN Task Management System
+# Todo Management System
 
 A full-stack task management application with JWT authentication, role-based permissions, and an admin dashboard.
 
@@ -18,31 +18,22 @@ A full-stack task management application with JWT authentication, role-based per
 
 ## 1. Demo
 
-### Login and Signup
+**Live Application:** [TODO: Add frontend deployment URL]
 
-| Login | Signup |
-|---|---|
-| ![Login page](docs/screenshots/login.png) | ![Signup page](docs/screenshots/signup.png) |
+**Backend API:** [TODO: Add backend deployment URL]
 
-### Task Dashboard
+### Screenshots
 
-![Task dashboard showing task summary, task creation, search and limit controls](docs/screenshots/tasks-dashboard.png)
+<!-- Replace these placeholders with actual screenshots -->
 
-### Task List
+![Login Page](screenshots/login.png)
+*Login page*
 
-![Task list with completion status, edit and delete actions](docs/screenshots/task-list.png)
+![Todo Dashboard](screenshots/todos.png)
+*Todo management dashboard*
 
-### Admin Dashboard and User Management
-
-![Admin dashboard with user summary and create-user form](docs/screenshots/admin-dashboard.png)
-
-![Admin user management table](docs/screenshots/admin-user-management.png)
-
-### Dark Theme
-
-| Admin dashboard | Task list |
-|---|---|
-| ![Admin dashboard in dark theme](docs/screenshots/admin-dashboard-dark.png) | ![Task list in dark theme](docs/screenshots/task-list-dark.png) |
+![Admin Dashboard](screenshots/admin.png)
+*Admin dashboard*
 
 ---
 
