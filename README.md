@@ -10,9 +10,9 @@ A full-stack Todo Management Application built with the MERN stack, featuring JW
 
 ## 1. Demo
 
-**Live Application:** [TODO: Add frontend deployment URL]
+**Live Application:** [[TODO: Add frontend deployment URL]](https://todo-api-frontend-fnzb.onrender.com)
 
-**Backend API:** [TODO: Add backend deployment URL]
+**Backend API:** [TODO: Add backend deployment URL](https://todo-api-backend-poo2.onrender.com)
 
 ### Screenshots
 
