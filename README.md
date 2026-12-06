@@ -246,7 +246,7 @@ All `/users` endpoints require authentication and the `admin` role.
 
 ---
 
-## 8. Roles and Permissions 
+## 8. Roles and Permissions 🎭 
 
 | Capability                     | User | Moderator | Admin |
 | ------------------------------ | ---: | --------: | ----: |
