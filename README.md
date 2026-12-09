@@ -16,17 +16,21 @@ A full-stack task management application with JWT authentication, role-based per
 
 ---
 
-## 1. Demo
+## 1. Demo 🎬
 
 **Live Application:** https://todo-api-frontend-fnzb.onrender.com
 
 **Backend API:** https://todo-api-backend-poo2.onrender.com
 
-### Login and Signup
+## Screenshots 📸 
 
-| Login                                     | Signup                                      |
-| ----------------------------------------- | ------------------------------------------- |
-| ![Login Page](docs/screenshots/login.png) | ![Signup Page](docs/screenshots/signup.png) |
+### Login 
+
+![Login Page](docs/screenshots/login.png) 
+
+### Signup
+
+![Signup Page](docs/screenshots/signup.png) 
 
 ### Task Dashboard
 
@@ -44,21 +48,25 @@ A full-stack task management application with JWT authentication, role-based per
 
 ![Admin User Management](docs/screenshots/admin-user-management.png)
 
-### Dark Theme
+## Dark Theme
 
-| Admin Dashboard                                                | Task List                                                |
-| -------------------------------------------------------------- | -------------------------------------------------------- |
-| ![Admin Dark Theme](docs/screenshots/admin-dashboard-dark.png) | ![Tasks Dark Theme](docs/screenshots/task-list-dark.png) |
+### Admin Dashboard                                                
+                                              
+![Admin Dark Theme](docs/screenshots/admin-dashboard-dark.png)
+
+### Task List  
+
+![Tasks Dark Theme](docs/screenshots/task-list-dark.png)
 
 ---
 
-## 2. Goal
+## 2. Goal 🎯
 
 TaskFlow provides an authenticated place to create and manage personal tasks. It also demonstrates role-based access control, where moderators and administrators can manage todos across users, while administrators can manage user accounts and roles.
 
 ---
 
-## 3. Features
+## 3. Features ✨
 
 ### Authentication
 
@@ -89,7 +97,7 @@ TaskFlow provides an authenticated place to create and manage personal tasks. It
 
 ---
 
-## 4. Tech Stack
+## 4. Tech Stack 🛠️
 
 | Layer            | Technology                  | Purpose                                    |
 | ---------------- | --------------------------- | ------------------------------------------ |
@@ -109,7 +117,7 @@ TaskFlow provides an authenticated place to create and manage personal tasks. It
 
 ---
 
-## 5. Architecture
+## 5. Architecture 🏗️
 
 The React client sends HTTP requests to the Express API. The API authenticates the request, checks permissions, validates input, and delegates data operations to services and Mongoose models. MongoDB stores users and todos.
 
@@ -134,7 +142,7 @@ flowchart TD
 
 ---
 
-## 6. Folder Structure
+## 6. Repository Structure 📁
 
 ```text
  todo-api-mern/
@@ -175,7 +183,7 @@ flowchart TD
 
 ---
 
-## 7. API Documentation
+## 7. API Documentation 📋
 
 **Production API base URL:** `https://todo-api-backend-poo2.onrender.com`  
 **Local API base URL:** `http://localhost:3000`
@@ -238,7 +246,7 @@ All `/users` endpoints require authentication and the `admin` role.
 
 ---
 
-## 8. Roles and Permissions
+## 8. Roles and Permissions 🎭 
 
 | Capability                     | User | Moderator | Admin |
 | ------------------------------ | ---: | --------: | ----: |
@@ -251,11 +259,11 @@ All `/users` endpoints require authentication and the `admin` role.
 | Delete all users' todos        |   No |       Yes |   Yes |
 | Manage user accounts and roles |   No |        No |   Yes |
 
-The backend enforces these permissions through middleware. The frontend also restricts the Admin page to users whose role is `admin`.
+The backend enforces these permissions through middleware. The frontend also restricts the Admin page to users with the `admin` role.
 
 ---
 
-## 9. Database Schema
+## 9. Database Schema 📊
 
 The application uses two Mongoose models. Mongoose creates the `users` and `todos` collections.
 
@@ -300,7 +308,7 @@ erDiagram
 
 ---
 
-## 10. Environment Variables
+## 10. Environment Variables ⚙️
 
 Create separate environment files. Do not commit real `.env` or `.env.local` files.
 
@@ -323,7 +331,7 @@ Vite exposes variables prefixed with `VITE_` to browser code. Do not put secrets
 
 ---
 
-## 11. Getting Started
+## 11. Getting Started 🚀
 
 ### Prerequisites
 
@@ -400,7 +408,7 @@ Vite prints the local frontend URL in the terminal (normally `http://localhost:5
 
 ---
 
-## 12. Available Scripts
+## 12. Available Scripts 📜
 
 Run each command from its respective directory.
 
@@ -423,7 +431,7 @@ Run each command from its respective directory.
 
 ---
 
-## 13. Testing
+## 13. Testing 🧪
 
 No automated unit or integration tests are currently configured. The backend `npm test` script is a placeholder. Frontend linting is available:
 
@@ -434,7 +442,7 @@ npm run lint
 
 ---
 
-## 14. Deployment
+## 14. Deployment ☁️
 
 The application is deployed on Render, with MongoDB Atlas as the database provider.
 
@@ -448,7 +456,7 @@ The deployed frontend must use the backend URL as `VITE_API_URL`. The backend's 
 
 ---
 
-## 15. Challenges and Technical Learnings
+## 15. Challenges and Technical Learnings 💡
 
 - **Role-based authorization:** Mapped roles to explicit permissions and applied middleware to distinguish own-resource access from all-resource access.
 - **Resource ownership:** Stored the creator's ObjectId on each todo and checked ownership before user-level read, update, and delete operations.
@@ -457,7 +465,7 @@ The deployed frontend must use the backend URL as `VITE_API_URL`. The backend's 
 
 ---
 
-## 16. Future Improvements
+## 16. Future Improvements 🔮
 
 - Add automated backend unit and API integration tests, plus frontend component tests.
 - Add pagination and sorting for large todo and user lists.
@@ -467,7 +475,7 @@ The deployed frontend must use the backend URL as `VITE_API_URL`. The backend's 
 
 ---
 
-## 17. Author and License
+## 17. Author and License 😎
 
 **Vijay Kumar**  
 GitHub: [@vijaykumar2858](https://github.com/vijaykumar2858)  
