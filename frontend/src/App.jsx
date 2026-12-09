@@ -44,7 +44,7 @@ export function Header() {
       <div className="header-container">
         <NavLink to="/todos" className="app-brand">
           <span className="brand-icon">✓</span>
-          <span>Todo App</span>
+          <span>TaskFlow</span>
         </NavLink>
 
         {isAuthenticated && (
